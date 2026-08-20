@@ -1,0 +1,8 @@
+{
+  "name": "biomedical-research",
+  "version": "0.1.0",
+  "description": "Claude Code skills protocol for biomedical systematic review: MCP-grounded citations, empirical integrity, PRISMA/PROSPERO systematic reviews, novelty checks, Zotero operations, and parallel-critic manuscript revision — plus a curated set of bioinformatics, clinical, and scientific-communication skills for health-science research.",
+  "author": { "name": "Philip Appiah" },
+  "license": "MIT",
+  "homepage": "https://github.com/barah123/claude-biomedical-research-skills"
+}
