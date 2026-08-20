@@ -40,7 +40,7 @@ generalize into.
 From within Claude Code:
 
 ```
-/plugin marketplace add barah123/claude-biomedical-research-skills
+/plugin marketplace add barah123/Claude-Biomedical-Research-Skills
 /plugin install biomedical-research
 ```
 
